@@ -1,0 +1,1 @@
+Using the great book by Al Sweigart, I went through to learn to better utilize python to.. automate the boring things. The repository of the same name is a number of chapter projects though any personal updates or personal implementations of these ideas are for the most part lacking as, alas, time is finite and I have but a little. 
